@@ -1,1 +1,24 @@
-Welcome to the aether-posts wiki!
+Aether Posts is a Statamic add-on that gives every UAMS site one definition of posts, post categories and post tags. It ships the blueprints, fieldsets, templates, query scopes and news services for the `posts`, `post_categories` and `post_tags` collections, with every handle unchanged from the sites that used them first.
+
+This wiki holds the documentation: a walkthrough, a task guide, the reference and troubleshooting. The [README](https://github.com/UAMS-Web/aether-posts#readme) keeps the overview, the requirements and installation.
+
+## Getting started
+
+*   [Installation (README)](https://github.com/UAMS-Web/aether-posts#installation): add the package to a Statamic install.
+*   [Walkthrough](Walkthrough): from a fresh install to a post, a category and a tag in the Control Panel.
+
+## Guides
+
+*   [Task guide](Task-guide): list the posts in one category or under one tag.
+
+## Troubleshooting
+
+*   [Troubleshooting](Troubleshooting): a collection that lists its blueprints fails, and a template change that has no effect.
+
+## Reference
+
+*   [Reference](Reference): the blueprints, scopes, tag, computed field, News block and templates the add-on provides.
+
+## Project
+
+*   [Project](Project): where the add-on is developed and how to report a problem.
